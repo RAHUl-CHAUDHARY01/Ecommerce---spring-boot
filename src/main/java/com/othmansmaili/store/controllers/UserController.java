@@ -24,7 +24,7 @@ import java.util.Set;
 @AllArgsConstructor
 @RequestMapping("/users")
 @Tag(name = "Users")
-public class UserController {
+public  class UserController {
     private final UserRepository userRepository;
     private final UserMapper userMapper;
     private final PasswordEncoder passwordEncoder;
